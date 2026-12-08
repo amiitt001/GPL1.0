@@ -75,3 +75,7 @@
 © 2026 **CLUB LOOP**. All rights reserved.  
 Authorized for use in official Galgotias Programming League tournaments.
 Only the best advance. 🚀
+
+---
+
+Portfolio: [amitverma.dev](https://www.amitverma.dev/)
